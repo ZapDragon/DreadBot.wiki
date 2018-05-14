@@ -1,0 +1,41 @@
+= Welcome to Group Guardian =
+The new age Telegram bot. Here, we will answer Frequently Asked Questions and assist you with getting your bot operational.
+
+== Telegram Bot Setup ==
+
+=== Creating a New bot with BotFather ===
+In order to use Group Guardian, you must first contact [https://t.me/BotFather @BotFather].
+It will assist you with creating a new bot, set its name, @username, and give you the access token.
+The access token is very important. Is it is how Group Guardian will interface with Telegram.
+
+'''PROTECT YOUR TOKEN!'''
+Do not tell anyone your access token. Telegram staff, nor Group Guardian developers will ever ask you for your token.
+Do not share it with anybody for any reason.
+
+=== Additional Setup with BotFather ===
+
+Bot Father will only ask what it needs to create the bot. If you want to personalize it further, there are other commands and options you can use to tailor your bot to the environment it will be used in.
+
+* /setname - You can later change the bot's name if needed.
+* /setdescription - This is seen when a user first looks into the chat window of your bot. This can say what ever you want.
+* /setabouttext - This is the "Bio" of your bot and is see on its profile view. This has a small character limit.
+* /setuserpic - This will give your bot an Icon, giving it more personality, and makes a bot far more trust worthy in appearance as an administration bot.
+
+For any additional command help, please ask [https://t.me/BotFather @BotFather] by doing /start
+
+== Basic Installation and Configuration of Group Guardian ==
+
+When you download a precompiled binary of the bot application, you will find that it doesn't have any configuration file.
+''config.json''
+
+The first step is to run the bot, and use the built-in steps to configure it and generate a new config file.
+Below are a detailed explanation of each question the bot will ask you when you use the bot's configuration guide.
+
+
+
+=== Bot Token ===
+This is a numeric:alpha formatted code that uniquely binds your bot to Telegram. This is how Group Guardian uses the bot you made specifically. Example: 9876543212:KJhfjkdhfghljHEfjkiowpoASmhksjs_sjfh
+
+== Advanced Configuration ==
+
+These configuration options should not be altered in MOST Situations. Only change these settings if you truly understand what they are for, and how they will impact your bot's performance and behavior.
