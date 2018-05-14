@@ -31,10 +31,34 @@ When you download a precompiled binary of the bot application, you will find tha
 The first step is to run the bot, and use the built-in steps to configure it and generate a new config file.
 Below are a detailed explanation of each question the bot will ask you when you use the bot's configuration guide.
 
-
-
 === Bot Token ===
 This is a numeric:alpha formatted code that uniquely binds your bot to Telegram. This is how Group Guardian uses the bot you made specifically. Example: 9876543212:KJhfjkdhfghljHEfjkiowpoASmhksjs_sjfh
+
+=== Admins ===
+This is a comma separated list of user ids you want to grant administrative control over the bot.
+Example: 123456789,987654321,11111111
+If you want only yourself to have admin control over Group Guardian, provide only your ID number.
+
+You cannot use @usernames. These numbers are unique, and permanently assigned to your Telegram account.
+To get your user id, contact [https://t.me/userinfobot @UserInfoBot]
+
+To get the id of other users, forward a message from that user to [https://t.me/userinfobot @UserInfoBot]
+
+=== Log Chat ===
+
+This is a single id number of a chat you want to send System logs to such as Crashes, Bugs, or Global messages.
+Example: -100987654321
+
+It's also a good place to perform admin commands, especially if you have more than one Admin assigned to your bot.
+At this time, the best method for getting the ID of groups, or channels is using [http://plusmessenger.org/ Plus Messenger] for mobile devices.
+You can enter your own user ID here if you wish, and set this up later when the bot is running.
+
+=== Language ===
+
+If your primary language is not English, you can set the global default language here.
+Supported languages: en
+More languages will be supported as development progresses.
+
 
 == Advanced Configuration ==
 
