@@ -1,15 +1,15 @@
-= Welcome to Group Guardian =
-The new age Telegram bot. Here, we will answer Frequently Asked Questions and assist you with getting your bot operational.
+= Welcome to DreadBot =
+The free, flexible open-platform Telegram bot. Here, we will answer Frequently Asked Questions and assist you with getting your bot operational.
 
 == Telegram Bot Setup ==
 
 === Creating a New bot with BotFather ===
-In order to use Group Guardian, you must first contact [https://t.me/BotFather @BotFather].
+In order to use DreadBot, you must first contact [https://t.me/BotFather @BotFather].
 It will assist you with creating a new bot, set its name, @username, and give you the access token.
-The access token is very important. Is it is how Group Guardian will interface with Telegram.
+The access token is very important. Is it is how DreadBot will interface with Telegram.
 
 '''PROTECT YOUR TOKEN!'''
-Do not tell anyone your access token. Telegram staff, nor Group Guardian developers will ever ask you for your token.
+Do not tell anyone your access token. Telegram staff, nor DreadBot developers will ever ask you for your token.
 Do not share it with anybody for any reason.
 
 === Additional Setup with BotFather ===
@@ -23,43 +23,13 @@ Bot Father will only ask what it needs to create the bot. If you want to persona
 
 For any additional command help, please ask [https://t.me/BotFather @BotFather] by doing /start
 
-== Basic Installation and Configuration of Group Guardian ==
+== Basic Installation and Configuration of DreadBot ==
 
-When you download a precompiled binary of the bot application, you will find that it doesn't have any configuration file.
-''config.json''
+When you download a precompiled binary of the bot application, you will find that it doesn't have any configuration file ''config.json'' or similar. DreadBot Does not use configuration files of this type. It instead, uses a local Database system.
 
-The first step is to run the bot, and use the built-in steps to configure it and generate a new config file.
+The first step to getting DreadBot running, is to run the bot and use the built-in steps to configure it. It will create a ''DreadBot.db'' file. This is the Database, where all settings and data are kept. Do not move or rename this file.
 Below are a detailed explanation of each question the bot will ask you when you use the bot's configuration guide.
 
 === Bot Token ===
-This is a numeric:alpha formatted code that uniquely binds your bot to Telegram. This is how Group Guardian uses the bot you made specifically. Example: 9876543212:KJhfjkdhfghljHEfjkiowpoASmhksjs_sjfh
+This is a numeric:alpha formatted code that uniquely binds your bot to Telegram. This is how DreadBot uses the bot you made specifically. Example: 9876543212:KJhfjkdhfghljHEfjkiowpoASmhksjs_sjfh
 
-=== Admins ===
-This is a comma separated list of user ids you want to grant administrative control over the bot.
-Example: 123456789,987654321,11111111
-If you want only yourself to have admin control over Group Guardian, provide only your ID number.
-
-You cannot use @usernames. These numbers are unique, and permanently assigned to your Telegram account.
-To get your user id, contact [https://t.me/userinfobot @UserInfoBot]
-
-To get the id of other users, forward a message from that user to [https://t.me/userinfobot @UserInfoBot]
-
-=== Log Chat ===
-
-This is a single id number of a chat you want to send System logs to such as Crashes, Bugs, or Global messages.
-Example: -100987654321
-
-It's also a good place to perform admin commands, especially if you have more than one Admin assigned to your bot.
-At this time, the best method for getting the ID of groups, or channels is using [http://plusmessenger.org/ Plus Messenger] for mobile devices.
-You can enter your own user ID here if you wish, and set this up later when the bot is running.
-
-=== Language ===
-
-If your primary language is not English, you can set the global default language here.
-Supported languages: en
-More languages will be supported as development progresses.
-
-
-== Advanced Configuration ==
-
-These configuration options should not be altered in MOST Situations. Only change these settings if you truly understand what they are for, and how they will impact your bot's performance and behavior.
